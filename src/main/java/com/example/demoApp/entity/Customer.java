@@ -8,7 +8,7 @@ public class Customer {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-
+    
     private String name;
     private String email;
 
@@ -31,5 +31,11 @@ public class Customer {
     }
     public void setEmail(String email){
         this.email = email;
+    }
+    public void setId(Long id){
+        this.id = id;
+    }
+      public Long getId(){
+        return id;
     }
 }
